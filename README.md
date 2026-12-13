@@ -16,7 +16,7 @@
 ## 🌌 LeetCode Journey
 <p align="center">
   <a href="https://leetcode.com/u/Puneeth_04/">
-    <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?colors=123524,1B4D3E,E8FFF6,9FE8CE,00FFA3,2EF2B0,22D3EE,B57BFF&font=Fira%20Code&ext=heatmap&radius=16&border=0" alt="LeetCode stats" width="500"/>
+    <img src="https://leetcard.jacoblin.cool/Puneeth_04?colors=123524,1B4D3E,E8FFF6,9FE8CE,00FFA3,2EF2B0,22D3EE,B57BFF&font=Fira%20Code&ext=heatmap&radius=16&border=0" alt="LeetCode stats" width="500"/>
   </a>
 </p>
 
