@@ -1,27 +1,24 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:04150F,35:123524,70:00C98D,100:7B5CD6&height=200&section=header&text=Puneeth%20S&fontSize=55&fontColor=E8FFF6&fontAlignY=38" width="100%"/>
+<img src="./header.svg" alt="Puneeth S, aspiring AI engineer" width="100%"/>
 
-<h3 align="center">Hi 👋, I'm Puneeth S | Aspiring AI Engineer</h3>
+<img src="./about.svg" alt="About me" width="100%"/>
 
-## 🌿 About Me
-- 🎓 CSE student at NIE, Mysuru (Class of 2029)
-- 📍 Karnataka, India
-- 🌱 Learning Spring Boot, Hibernate and OOP
-- 🧩 Practising DSA in Java
-
-## 🛠️ Tech Stack
+<img src="./tech.svg" alt="Tech stack" width="100%"/>
 <p>
   <img src="https://skillicons.dev/icons?i=java,python,html,css,js,spring,hibernate,git,github&theme=dark"/>
 </p>
 
-## 🌌 LeetCode Journey
+<img src="./leetcode.svg" alt="LeetCode journey" width="100%"/>
 <p align="center">
   <a href="https://leetcode.com/u/Puneeth_04/">
-    <img src="https://leetcard.jacoblin.cool/Puneeth_04?colors=123524,1B4D3E,E8FFF6,9FE8CE,00FFA3,2EF2B0,22D3EE,B57BFF&font=Fira%20Code&ext=heatmap&radius=16&border=0" alt="LeetCode stats" width="500"/>
+    <img src="https://leetcard.jacoblin.cool/Puneeth_04?colors=020B08,0F2E22,FFFFFF,B8F5DC,00FFA3,00FFA3,FFD166,FF5C8A&font=Courier%20Prime&ext=heatmap&radius=16&border=0" alt="LeetCode stats" width="600"/>
   </a>
 </p>
 
-## 📫 Connect
-- [LinkedIn](https://www.linkedin.com/in/puneeth-s)
-- [Email](mailto:puneeth.s0407@gmail.com)
+<img src="./connect.svg" alt="Connect" width="100%"/>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/puneeth-s"><img src="./linkedin.svg" alt="LinkedIn" width="160"/></a>
+  <a href="mailto:puneeth.s0407@gmail.com"><img src="./email.svg" alt="Email" width="160"/></a>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B5CD6,30:00C98D,65:123524,100:04150F&height=120&section=footer" width="100%"/>
