@@ -13,7 +13,9 @@
     <img src="https://leetcard.jacoblin.cool/Puneeth_04?colors=020B08,0F2E22,FFFFFF,B8F5DC,00FFA3,00FFA3,FFD166,FF5C8A&font=Courier%20Prime&ext=heatmap&radius=16&border=0" alt="LeetCode stats" width="600"/>
   </a>
 </p>
-
+<p align="center">
+  <a href="https://github.com/puneeth047/LeetCode-Solutions/blob/main/CATEGORIES.md">📂 Browse my solutions by topic</a>
+</p>
 <img src="./connect.svg" alt="Connect" width="100%"/>
 
 <p align="center">
